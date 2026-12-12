@@ -1,0 +1,52 @@
+[
+  {
+    "method": "adapf",
+    "seed": 42,
+    "sha256": "6eb0179c50f84f0f94b80e7516fbede3f9c3c87a06c5b4daa181026b9a830ac0"
+  },
+  {
+    "method": "cm_fixedq",
+    "seed": 42,
+    "sha256": "3a96c545c2ac7200893c533eca826a0853178985f9671dd81da91908eede9403"
+  },
+  {
+    "method": "adapf",
+    "seed": 43,
+    "sha256": "b85c82bafcabe96e7cf0c8a1b0f70e120c039ffd9779417b383c322199e42ebb"
+  },
+  {
+    "method": "cm_fixedq",
+    "seed": 43,
+    "sha256": "e483515dc41b96f5aa3f9907f9d5b2874ee370e114f7ad7eb381d053ce809c7b"
+  },
+  {
+    "method": "adapf",
+    "seed": 44,
+    "sha256": "59ed0d94caa39f1e9536992945db898b832618674e5c172d42be2c8fb231c066"
+  },
+  {
+    "method": "cm_fixedq",
+    "seed": 44,
+    "sha256": "c3fb3500d4202a5b20a8ab412b2307ef7265ea8ff7e79f49ded776b713df292a"
+  },
+  {
+    "method": "adapf",
+    "seed": 45,
+    "sha256": "4982e69d875d5def3c839b25f81114963d3acbcd3ce91e16c54aaf9a9b03442a"
+  },
+  {
+    "method": "cm_fixedq",
+    "seed": 45,
+    "sha256": "e6a3eea72d5fc736c549495bbc4d9b7490c1b6d9e13b97e770601a1607114cbe"
+  },
+  {
+    "method": "adapf",
+    "seed": 46,
+    "sha256": "48bc22dc0c047d0947c3b5d8bd532a0653b616132fa8728ad7d49ad527dcaf5b"
+  },
+  {
+    "method": "cm_fixedq",
+    "seed": 46,
+    "sha256": "5696c049300426b4f0ae5a936863ad8b9fa52a1af99216d55c759280295707a7"
+  }
+]

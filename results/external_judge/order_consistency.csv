@@ -1,0 +1,13 @@
+comparison,baseline_method,baseline_label,scope,pair_units,valid_order_pairs,incomplete_order_pairs,consistent_pairs,disagreement_pairs,consistency_rate,both_orders_adapf_win,both_orders_adapf_loss,both_orders_tie,disagreement_pattern_counts,incomplete_pair_pattern_counts
+adapf_vs_vanilla,vanilla,vanilla DPO,overall,600,600,0,479,121,0.798333,120,7,352,"{""adapf_loss__adapf_win"": 5, ""adapf_loss__tie"": 15, ""adapf_win__tie"": 101}",{}
+adapf_vs_vanilla,vanilla,vanilla DPO,seed_42,200,200,0,137,63,0.685000,76,0,61,"{""adapf_win__tie"": 63}",{}
+adapf_vs_vanilla,vanilla,vanilla DPO,seed_43,200,200,0,173,27,0.865000,16,0,157,"{""adapf_loss__tie"": 3, ""adapf_win__tie"": 24}",{}
+adapf_vs_vanilla,vanilla,vanilla DPO,seed_44,200,200,0,169,31,0.845000,28,7,134,"{""adapf_loss__adapf_win"": 5, ""adapf_loss__tie"": 12, ""adapf_win__tie"": 14}",{}
+adapf_vs_fixed-q,fixed-q,fixed-q,overall,600,600,0,490,110,0.816667,125,8,357,"{""adapf_loss__adapf_win"": 2, ""adapf_loss__tie"": 11, ""adapf_win__tie"": 97}",{}
+adapf_vs_fixed-q,fixed-q,fixed-q,seed_42,200,200,0,150,50,0.750000,66,3,81,"{""adapf_loss__adapf_win"": 1, ""adapf_loss__tie"": 2, ""adapf_win__tie"": 47}",{}
+adapf_vs_fixed-q,fixed-q,fixed-q,seed_43,200,200,0,163,37,0.815000,24,1,138,"{""adapf_win__tie"": 37}",{}
+adapf_vs_fixed-q,fixed-q,fixed-q,seed_44,200,200,0,177,23,0.885000,35,4,138,"{""adapf_loss__adapf_win"": 1, ""adapf_loss__tie"": 9, ""adapf_win__tie"": 13}",{}
+adapf_vs_rappo,rappo,RAPPO,overall,600,600,0,477,123,0.795000,67,201,209,"{""adapf_loss__adapf_win"": 17, ""adapf_loss__tie"": 55, ""adapf_win__tie"": 51}",{}
+adapf_vs_rappo,rappo,RAPPO,seed_42,200,200,0,158,42,0.790000,24,123,11,"{""adapf_loss__adapf_win"": 11, ""adapf_loss__tie"": 20, ""adapf_win__tie"": 11}",{}
+adapf_vs_rappo,rappo,RAPPO,seed_43,200,200,0,161,39,0.805000,19,1,141,"{""adapf_loss__tie"": 9, ""adapf_win__tie"": 30}",{}
+adapf_vs_rappo,rappo,RAPPO,seed_44,200,200,0,158,42,0.790000,24,77,57,"{""adapf_loss__adapf_win"": 6, ""adapf_loss__tie"": 26, ""adapf_win__tie"": 10}",{}

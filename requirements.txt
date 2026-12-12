@@ -1,0 +1,17 @@
+# Core training stack. These versions match the recorded experiment environment
+# and the CPU regression tests. Install a CUDA build of PyTorch for GPU training,
+# for example: pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu118
+torch>=2.7.1
+transformers==4.57.6
+tokenizers==0.22.2
+datasets==4.5.0
+peft==0.17.1
+trl==0.24.0
+accelerate==1.10.1
+safetensors
+numpy>=2.0.2
+pandas>=2.3.3
+pyarrow
+
+# PairRM evaluation (src/evaluation/pairrm_*.py)
+llm-blender

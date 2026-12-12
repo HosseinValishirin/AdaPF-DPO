@@ -1,0 +1,63 @@
+{
+  "repo": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+  "revision": "cba2f842f3f1af2f1b2f0d35e794d789976390c5",
+  "total_bytes": 15027321655,
+  "files": [
+    {
+      "name": ".gitattributes",
+      "bytes": 1695
+    },
+    {
+      "name": "LICENSE",
+      "bytes": 7627
+    },
+    {
+      "name": "README.md",
+      "bytes": 16124
+    },
+    {
+      "name": "assets/skywork_logo.png",
+      "bytes": 118662
+    },
+    {
+      "name": "chat_template.jinja",
+      "bytes": 389
+    },
+    {
+      "name": "config.json",
+      "bytes": 993
+    },
+    {
+      "name": "model-00001-of-00004.safetensors",
+      "bytes": 4976698672
+    },
+    {
+      "name": "model-00002-of-00004.safetensors",
+      "bytes": 4999802720
+    },
+    {
+      "name": "model-00003-of-00004.safetensors",
+      "bytes": 4915916176
+    },
+    {
+      "name": "model-00004-of-00004.safetensors",
+      "bytes": 117473824
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "bytes": 23948
+    },
+    {
+      "name": "special_tokens_map.json",
+      "bytes": 340
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 17209920
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 50565
+    }
+  ]
+}

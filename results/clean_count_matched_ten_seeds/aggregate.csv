@@ -1,0 +1,3 @@
+metric,n_seeds,mean,sample_sd,seed_bootstrap_ci_low,seed_bootstrap_ci_high,seeds_favoring_adapf,seeds_favoring_static,aggregate_wins,aggregate_ties,aggregate_static_wins
+AdaPF_minus_static_URM,10,-0.03436851934953169,0.06256199310961784,-0.06861362121321939,0.001978593739596215,3,7,,,
+PairRM_AdaPF_tie_adjusted_rate,10,0.5116477272727272,0.032258186011279236,0.4936079545454546,0.5316761363636363,,,1794,14,1712

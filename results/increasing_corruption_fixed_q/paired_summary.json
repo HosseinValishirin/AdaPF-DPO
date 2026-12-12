@@ -1,0 +1,34 @@
+{
+  "urm_adapf_minus_cm_fixedq": {
+    "mean": -0.09488127448342062,
+    "sample_sd": 0.12411421449803423,
+    "seed_bootstrap_ci95": [
+      -0.1818020994013006,
+      0.012278903614390968
+    ]
+  },
+  "pairrm_adapf_wintie": {
+    "mean": 0.609375,
+    "sample_sd": 0.0567915420502949,
+    "seed_bootstrap_ci95": [
+      0.5590909090909091,
+      0.6471590909090909
+    ]
+  },
+  "recall_adapf_minus_cm_fixedq": {
+    "mean": -0.02890995260663507,
+    "sample_sd": 0.008180934287182003,
+    "seed_bootstrap_ci95": [
+      -0.03495260663507108,
+      -0.022037914691943127
+    ]
+  },
+  "clean_retention_adapf_minus_cm_fixedq": {
+    "mean": -0.009611975576127607,
+    "sample_sd": 0.0027199954848853717,
+    "seed_bootstrap_ci95": [
+      -0.01162103604490835,
+      -0.007327161709671071
+    ]
+  }
+}

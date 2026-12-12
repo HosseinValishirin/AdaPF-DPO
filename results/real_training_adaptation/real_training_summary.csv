@@ -1,0 +1,34 @@
+metric,value,notes
+optimizer_steps,106,logical optimizer-step rows in controlled instrumented AdaPF control
+total_realized_exclusions,3365,must equal 3365
+validation_status,PASS,
+q_min,22,
+q_median,32.0,
+q_mean,31.745283018867923,
+q_max,34,
+q_distinct_values,9,"22,25,27,28,30,31,32,33,34"
+fraction_steps_q_equals_0,0.0,
+fraction_by_q_value,22:0.009; 25:0.009; 27:0.009; 28:0.019; 30:0.057; 31:0.217; 32:0.377; 33:0.245; 34:0.057,q:value_fraction
+epsilon_raw_min,0.515625,
+epsilon_raw_mean,0.6807863421955404,
+epsilon_raw_max,0.8125,
+epsilon_ema_min,0.53125,
+epsilon_ema_mean,0.6737097556840049,
+epsilon_ema_max,0.7229958332569414,
+candidate_count_min,33,
+candidate_count_mean,43.424528301886795,
+candidate_count_max,52,
+first_half_q_mean,31.39622641509434,steps 1-53
+second_half_q_mean,32.094339622641506,steps 54-106
+first_half_q_median,32,steps 1-53
+second_half_q_median,32,steps 54-106
+first_half_epsilon_raw_mean,0.676002358490566,steps 1-53
+second_half_epsilon_raw_mean,0.6855703259005146,steps 54-106
+first_half_epsilon_ema_mean,0.6648249792877589,steps 1-53
+second_half_epsilon_ema_mean,0.682594532080251,steps 54-106
+pearson_q_vs_epsilon_raw,0.21862695437345542,descriptive association
+spearman_q_vs_epsilon_raw,0.4085850046604269,descriptive association
+pearson_q_vs_epsilon_ema,0.7775285774055323,descriptive association
+spearman_q_vs_epsilon_ema,0.9313288981195428,descriptive association
+pearson_q_vs_progress,0.28029545069166245,temporal variation
+fixed_q_4_visual_reference_useful,yes_as_low_static_reference,"included as dotted horizontal reference, but numerical claims use raw q_t only"

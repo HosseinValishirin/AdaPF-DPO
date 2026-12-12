@@ -1,0 +1,13 @@
+panel,signal_condition,metric,seed_count,mean,standard_deviation,notes
+Panel B signal-informativeness under abrupt shift,favorable,corruption_proxy_error,5,0.05389452073,0.00295252288,AdaPF beta 0.8
+Panel B signal-informativeness under abrupt shift,favorable,corruption_recall,5,0.677026845,0.007383562696,AdaPF beta 0.8
+Panel B signal-informativeness under abrupt shift,favorable,clean_retention,5,0.9960576245,0.0007463354144,AdaPF beta 0.8
+Panel B signal-informativeness under abrupt shift,favorable,adaptation_delay_batches,5,12.8,7.758865897,Only identifiable reached seeds; do not impute unidentifiable/unreached cases.
+Panel B signal-informativeness under abrupt shift,moderately_overlapping,corruption_proxy_error,5,0.1707498753,0.006038300226,AdaPF beta 0.8
+Panel B signal-informativeness under abrupt shift,moderately_overlapping,corruption_recall,5,0.5447878526,0.006450190768,AdaPF beta 0.8
+Panel B signal-informativeness under abrupt shift,moderately_overlapping,clean_retention,5,0.7973387366,0.007514928464,AdaPF beta 0.8
+Panel B signal-informativeness under abrupt shift,moderately_overlapping,adaptation_delay_batches,5,12.2,8.105553652,Only identifiable reached seeds; do not impute unidentifiable/unreached cases.
+Panel B signal-informativeness under abrupt shift,highly_overlapping,corruption_proxy_error,5,0.224833444,0.008196039822,AdaPF beta 0.8
+Panel B signal-informativeness under abrupt shift,highly_overlapping,corruption_recall,5,0.4379408609,0.008117292006,AdaPF beta 0.8
+Panel B signal-informativeness under abrupt shift,highly_overlapping,clean_retention,5,0.7020415703,0.009393767736,AdaPF beta 0.8
+Panel B signal-informativeness under abrupt shift,highly_overlapping,adaptation_delay_batches,3,3,3,Only identifiable reached seeds; do not impute unidentifiable/unreached cases.

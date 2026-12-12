@@ -1,0 +1,5 @@
+judge_call_id,raw_custom_id_sha256,statistical_unit_id,seed,prompt_index,prompt_sha256,comparison,baseline_method,order,order_A,order_B,adapf_generation_sha256,baseline_generation_sha256
+fixture_unitA_adapf_first,,unit_A,42,1,pA,adapf_vs_vanilla,vanilla,adapf_first,adapf,vanilla,aA,bA
+fixture_unitA_baseline_first,,unit_A,42,1,pA,adapf_vs_vanilla,vanilla,baseline_first,vanilla,adapf,aA,bA
+fixture_unitB_adapf_first,,unit_B,42,2,pB,adapf_vs_vanilla,vanilla,adapf_first,adapf,vanilla,aB,bB
+fixture_unitB_baseline_first,,unit_B,42,2,pB,adapf_vs_vanilla,vanilla,baseline_first,vanilla,adapf,aB,bB

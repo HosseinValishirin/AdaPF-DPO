@@ -1,0 +1,4 @@
+comparison,baseline_method,baseline_label,pair_units,judgments,adapf_wins,adapf_losses,ties,tie_adjusted_adapf_win_rate,ci_lower_95,ci_upper_95,bootstrap_replicates,bootstrap_seed,bootstrap_unit,bootstrap_estimates_sha256,pair_units_adapf_favored,pair_units_baseline_favored,pair_units_tie_or_split
+adapf_vs_vanilla,vanilla,vanilla DPO,600,1200,346,34,820,0.630000,0.612500,0.647500,10000,20260720,order_swapped_prompt_seed_pair,a4e619b9bd646e7582be093dac213702e03e5186b8ab0cfaa915eaece67c916e,221,22,357
+adapf_vs_fixed-q,fixed-q,fixed-q,600,1200,349,29,822,0.633333,0.615833,0.650833,10000,20260720,order_swapped_prompt_seed_pair,a75ccbe8273b85ad2ad19b5441f9c3ccbd3208c8d4b85d012221a00fa2cab869,222,19,359
+adapf_vs_rappo,rappo,RAPPO,600,1200,202,474,524,0.386667,0.360417,0.412917,10000,20260720,order_swapped_prompt_seed_pair,2428b2e4e5244395e9244ee73c02d1b706d708e3519c7441717f7b7b84d71d9e,118,256,226

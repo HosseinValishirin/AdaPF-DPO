@@ -1,0 +1,4 @@
+seed,steps,ema_total,static_scheduled_total,static_realized_total,noema_total,noema_minus_ema,static_schedule_pretrained,static_schedule_vs_realized_steps_equal
+42,106,3365,3365,3365,3412,47,true,106
+43,106,3366,3366,3366,3413,47,true,106
+44,106,3373,3373,3373,3416,43,true,106

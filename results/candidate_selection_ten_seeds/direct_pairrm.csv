@@ -1,0 +1,4 @@
+comparison,total,small_margin_wins,ties,comparison_rule_wins,small_margin_tie_adjusted_win_rate
+small_margin_vs_random,3520,2118,5,1397,0.6024147727272727
+small_margin_vs_large_margin,3520,2829,0,691,0.8036931818181818
+small_margin_vs_dpo_loss,3520,2754,0,766,0.7823863636363636

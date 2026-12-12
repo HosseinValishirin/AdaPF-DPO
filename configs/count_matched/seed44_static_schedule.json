@@ -1,0 +1,646 @@
+{
+  "rule": "start from uniform floor-allocation schedule; cap infeasible q_uniform,t at candidate_count; redistribute deficit one exclusion at a time to feasible steps with smallest q_current - q_uniform, tie-broken by step index",
+  "schedule": [
+    {
+      "cumulative_scheduled_q": 32,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 1
+    },
+    {
+      "cumulative_scheduled_q": 65,
+      "scheduled_q": 33,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 2
+    },
+    {
+      "cumulative_scheduled_q": 98,
+      "scheduled_q": 33,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 3
+    },
+    {
+      "cumulative_scheduled_q": 131,
+      "scheduled_q": 33,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 4
+    },
+    {
+      "cumulative_scheduled_q": 163,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 5
+    },
+    {
+      "cumulative_scheduled_q": 194,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 6
+    },
+    {
+      "cumulative_scheduled_q": 226,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 7
+    },
+    {
+      "cumulative_scheduled_q": 258,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 8
+    },
+    {
+      "cumulative_scheduled_q": 290,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 9
+    },
+    {
+      "cumulative_scheduled_q": 322,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 10
+    },
+    {
+      "cumulative_scheduled_q": 354,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 11
+    },
+    {
+      "cumulative_scheduled_q": 385,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 12
+    },
+    {
+      "cumulative_scheduled_q": 417,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 13
+    },
+    {
+      "cumulative_scheduled_q": 449,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 14
+    },
+    {
+      "cumulative_scheduled_q": 481,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 15
+    },
+    {
+      "cumulative_scheduled_q": 513,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 16
+    },
+    {
+      "cumulative_scheduled_q": 544,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 17
+    },
+    {
+      "cumulative_scheduled_q": 576,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 18
+    },
+    {
+      "cumulative_scheduled_q": 608,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 19
+    },
+    {
+      "cumulative_scheduled_q": 640,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 20
+    },
+    {
+      "cumulative_scheduled_q": 672,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 21
+    },
+    {
+      "cumulative_scheduled_q": 704,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 22
+    },
+    {
+      "cumulative_scheduled_q": 735,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 23
+    },
+    {
+      "cumulative_scheduled_q": 767,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 24
+    },
+    {
+      "cumulative_scheduled_q": 799,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 25
+    },
+    {
+      "cumulative_scheduled_q": 831,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 26
+    },
+    {
+      "cumulative_scheduled_q": 863,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 27
+    },
+    {
+      "cumulative_scheduled_q": 894,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 28
+    },
+    {
+      "cumulative_scheduled_q": 926,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 29
+    },
+    {
+      "cumulative_scheduled_q": 958,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 30
+    },
+    {
+      "cumulative_scheduled_q": 990,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 31
+    },
+    {
+      "cumulative_scheduled_q": 1022,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 32
+    },
+    {
+      "cumulative_scheduled_q": 1054,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 33
+    },
+    {
+      "cumulative_scheduled_q": 1085,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 34
+    },
+    {
+      "cumulative_scheduled_q": 1117,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 35
+    },
+    {
+      "cumulative_scheduled_q": 1149,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 36
+    },
+    {
+      "cumulative_scheduled_q": 1181,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 37
+    },
+    {
+      "cumulative_scheduled_q": 1213,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 38
+    },
+    {
+      "cumulative_scheduled_q": 1245,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 39
+    },
+    {
+      "cumulative_scheduled_q": 1276,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 40
+    },
+    {
+      "cumulative_scheduled_q": 1308,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 41
+    },
+    {
+      "cumulative_scheduled_q": 1340,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 42
+    },
+    {
+      "cumulative_scheduled_q": 1372,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 43
+    },
+    {
+      "cumulative_scheduled_q": 1404,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 44
+    },
+    {
+      "cumulative_scheduled_q": 1435,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 45
+    },
+    {
+      "cumulative_scheduled_q": 1467,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 46
+    },
+    {
+      "cumulative_scheduled_q": 1499,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 47
+    },
+    {
+      "cumulative_scheduled_q": 1531,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 48
+    },
+    {
+      "cumulative_scheduled_q": 1563,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 49
+    },
+    {
+      "cumulative_scheduled_q": 1595,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 50
+    },
+    {
+      "cumulative_scheduled_q": 1626,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 51
+    },
+    {
+      "cumulative_scheduled_q": 1658,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 52
+    },
+    {
+      "cumulative_scheduled_q": 1690,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 53
+    },
+    {
+      "cumulative_scheduled_q": 1722,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 54
+    },
+    {
+      "cumulative_scheduled_q": 1754,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 55
+    },
+    {
+      "cumulative_scheduled_q": 1785,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 56
+    },
+    {
+      "cumulative_scheduled_q": 1817,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 57
+    },
+    {
+      "cumulative_scheduled_q": 1849,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 58
+    },
+    {
+      "cumulative_scheduled_q": 1881,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 59
+    },
+    {
+      "cumulative_scheduled_q": 1913,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 60
+    },
+    {
+      "cumulative_scheduled_q": 1945,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 61
+    },
+    {
+      "cumulative_scheduled_q": 1976,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 62
+    },
+    {
+      "cumulative_scheduled_q": 2008,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 63
+    },
+    {
+      "cumulative_scheduled_q": 2040,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 64
+    },
+    {
+      "cumulative_scheduled_q": 2072,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 65
+    },
+    {
+      "cumulative_scheduled_q": 2104,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 66
+    },
+    {
+      "cumulative_scheduled_q": 2135,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 67
+    },
+    {
+      "cumulative_scheduled_q": 2167,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 68
+    },
+    {
+      "cumulative_scheduled_q": 2199,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 69
+    },
+    {
+      "cumulative_scheduled_q": 2231,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 70
+    },
+    {
+      "cumulative_scheduled_q": 2263,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 71
+    },
+    {
+      "cumulative_scheduled_q": 2295,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 72
+    },
+    {
+      "cumulative_scheduled_q": 2326,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 73
+    },
+    {
+      "cumulative_scheduled_q": 2358,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 74
+    },
+    {
+      "cumulative_scheduled_q": 2390,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 75
+    },
+    {
+      "cumulative_scheduled_q": 2422,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 76
+    },
+    {
+      "cumulative_scheduled_q": 2454,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 77
+    },
+    {
+      "cumulative_scheduled_q": 2486,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 78
+    },
+    {
+      "cumulative_scheduled_q": 2517,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 79
+    },
+    {
+      "cumulative_scheduled_q": 2549,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 80
+    },
+    {
+      "cumulative_scheduled_q": 2581,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 81
+    },
+    {
+      "cumulative_scheduled_q": 2613,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 82
+    },
+    {
+      "cumulative_scheduled_q": 2645,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 83
+    },
+    {
+      "cumulative_scheduled_q": 2676,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 84
+    },
+    {
+      "cumulative_scheduled_q": 2708,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 85
+    },
+    {
+      "cumulative_scheduled_q": 2740,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 86
+    },
+    {
+      "cumulative_scheduled_q": 2772,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 87
+    },
+    {
+      "cumulative_scheduled_q": 2804,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 88
+    },
+    {
+      "cumulative_scheduled_q": 2836,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 89
+    },
+    {
+      "cumulative_scheduled_q": 2867,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 90
+    },
+    {
+      "cumulative_scheduled_q": 2899,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 91
+    },
+    {
+      "cumulative_scheduled_q": 2931,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 92
+    },
+    {
+      "cumulative_scheduled_q": 2963,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 93
+    },
+    {
+      "cumulative_scheduled_q": 2995,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 94
+    },
+    {
+      "cumulative_scheduled_q": 3026,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 95
+    },
+    {
+      "cumulative_scheduled_q": 3058,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 96
+    },
+    {
+      "cumulative_scheduled_q": 3090,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 97
+    },
+    {
+      "cumulative_scheduled_q": 3122,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 98
+    },
+    {
+      "cumulative_scheduled_q": 3154,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 99
+    },
+    {
+      "cumulative_scheduled_q": 3186,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 100
+    },
+    {
+      "cumulative_scheduled_q": 3217,
+      "scheduled_q": 31,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 101
+    },
+    {
+      "cumulative_scheduled_q": 3249,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 102
+    },
+    {
+      "cumulative_scheduled_q": 3281,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 103
+    },
+    {
+      "cumulative_scheduled_q": 3313,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 104
+    },
+    {
+      "cumulative_scheduled_q": 3345,
+      "scheduled_q": 32,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 105
+    },
+    {
+      "cumulative_scheduled_q": 3373,
+      "scheduled_q": 28,
+      "source": "uniform count-matched schedule from the AdaPF-DPO exclusion total",
+      "step": 106
+    }
+  ],
+  "schedule_type": "cap_aware_count_matched_static",
+  "seed": 44,
+  "steps": 106,
+  "target_total_realized_q": 3373,
+  "uses_downstream_metrics": false
+}

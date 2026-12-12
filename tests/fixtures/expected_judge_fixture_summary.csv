@@ -1,0 +1,2 @@
+comparison,baseline_method,seed,prompt_seed_units,judgments,adapf_wins,adapf_losses,ties,tie_adjusted_adapf_win_rate
+adapf_vs_vanilla,vanilla,ALL,2,4,1,1,2,0.500000

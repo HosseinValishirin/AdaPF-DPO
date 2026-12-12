@@ -1,0 +1,21 @@
+{
+  "pairs": 1760,
+  "response_scores": 3520,
+  "skywork_adapf_preference": 0.5613636363636364,
+  "skywork_seed_clustered_95ci": [
+    0.5159090909090909,
+    0.6068181818181818
+  ],
+  "pairrm_adapf_preference": 0.609375,
+  "urm_adapf_preference": 0.4786931818181818,
+  "skywork_minus_pairrm": -0.04801136363636362,
+  "skywork_minus_pairrm_95ci": [
+    -0.08295454545454543,
+    -0.02102272727272725
+  ],
+  "skywork_pairrm_agreement": 0.6715909090909091,
+  "skywork_urm_agreement": 0.47102272727272726,
+  "length_vs_reward_diff_pearson": 0.05322755799980004,
+  "length_vs_skywork_win_pearson": 0.03832573656193611,
+  "mean_generation_token_difference": 8.45284090909091
+}

@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "elapsed_seconds": 200.49803737923503,
+  "urm_revision": "5344f0f4eb1ad2f8e5775c8a17bdc7f4819b49ec",
+  "pairrm_revision": "5b880cc73776ac75a835b3e0bd5169bcb5be013b",
+  "versions": {
+    "python": "3.9.25",
+    "torch": "2.7.1+cu118",
+    "transformers": "4.57.6",
+    "llm_blender": "unknown"
+  }
+}

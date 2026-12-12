@@ -1,0 +1,10 @@
+comparison,baseline_method,baseline_label,seed,pair_units,judgments,adapf_wins,adapf_losses,ties,tie_adjusted_adapf_win_rate,ci_lower_95,ci_upper_95,bootstrap_replicates,bootstrap_seed,bootstrap_unit,bootstrap_estimates_sha256,pair_units_adapf_favored,pair_units_baseline_favored,pair_units_tie_or_split
+adapf_vs_vanilla,vanilla,vanilla DPO,42,200,400,215,0,185,0.768750,0.740000,0.797500,10000,20260720,order_swapped_prompt_seed_pair,4f8ced8133838cb22e7d80c51eb0ec090cb105f37eb643747a068b468a234a59,139,0,61
+adapf_vs_vanilla,vanilla,vanilla DPO,43,200,400,56,3,341,0.566250,0.546250,0.587500,10000,20260720,order_swapped_prompt_seed_pair,008ea048f21ddab15d9995ab1852dc4d4e8c212dbc347c3d80eca7072aef6595,40,3,157
+adapf_vs_vanilla,vanilla,vanilla DPO,44,200,400,75,31,294,0.555000,0.525000,0.585000,10000,20260720,order_swapped_prompt_seed_pair,be8646fc9684a25421fdb70159ca14ea19f19ed36fb5dea9dc7483bb9d3c4794,42,19,139
+adapf_vs_fixed-q,fixed-q,fixed-q,42,200,400,180,9,211,0.713750,0.681250,0.746250,10000,20260720,order_swapped_prompt_seed_pair,0cba30f3e2eda7a8e3dbf961df4573d701cbb0943ac27a90ddfe0e3fb41e7d9e,113,5,82
+adapf_vs_fixed-q,fixed-q,fixed-q,43,200,400,85,2,313,0.603750,0.580000,0.628750,10000,20260720,order_swapped_prompt_seed_pair,c7bbb71d0574c5ff8489d075c0c6f9a469658f4fc2f73efbca5c5b70fa7b802b,61,1,138
+adapf_vs_fixed-q,fixed-q,fixed-q,44,200,400,84,18,298,0.582500,0.552500,0.612500,10000,20260720,order_swapped_prompt_seed_pair,f5775a78ad5b657b3dbac845db41fc395bcd6fa728e6eed76696ac4941ba6d79,48,13,139
+adapf_vs_rappo,rappo,RAPPO,42,200,400,70,277,53,0.241250,0.192500,0.292500,10000,20260720,order_swapped_prompt_seed_pair,12f7ac699c05f103fddcf75f24807ece6daaa3c7e532c3d132e3ec72f099bbf4,35,143,22
+adapf_vs_rappo,rappo,RAPPO,43,200,400,68,11,321,0.571250,0.547500,0.596250,10000,20260720,order_swapped_prompt_seed_pair,204514e3efce630f79f76e2513de1a30b96433c27a79aca1e952c3a22f8320b7,49,10,141
+adapf_vs_rappo,rappo,RAPPO,44,200,400,64,186,150,0.347500,0.301250,0.395000,10000,20260720,order_swapped_prompt_seed_pair,47b1f8dabd608196a118e2557d4024b18df0f44bd84cd663cf74ab372c9ac0a1,34,103,63
